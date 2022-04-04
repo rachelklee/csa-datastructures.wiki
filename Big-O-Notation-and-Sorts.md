@@ -15,3 +15,9 @@
 - Actual times from runtime 
 
 ![image](https://user-images.githubusercontent.com/77082379/161582864-62e6b789-da49-4e79-b65b-cda4e0ee7060.png)
+
+# Final Judgement
+- Merge sort is most efficient
+     - least comparisons
+     - fastest
+     - simple Big O complexity
